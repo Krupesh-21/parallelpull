@@ -1,0 +1,45 @@
+# Go binaries and build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go module cache & workspace files
+vendor/
+go.work
+go.work.sum
+
+# Test coverage
+*.coverprofile
+coverage.txt
+coverage.html
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# macOS junk
+.DS_Store
+
+# Windows junk
+Thumbs.db
+ehthumbs.db
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+
+# Dependency directories (if you ever vendor)
+vendor/
+
+# Built documentation / assets (if you add any later)
+docs/_site/
+site/
