@@ -24,9 +24,9 @@ It downloads multiple files simultaneously with configurable concurrency, real-t
 
 ## Demo
 
-<image-card alt="ParallelPull demo – concurrent downloads + graceful Ctrl+C" src="parallelpull-demo.gif" ></image-card>
+![ParallelPull demo – concurrent downloads with progress bars and graceful cancellation](parallelpull-demo.gif)
 
-(Demo showing multiple progress bars, downloads in parallel, and clean cancellation on Ctrl+C)
+*(GIF showing command execution, multiple progress bars updating simultaneously, successful downloads, and Ctrl+C cancellation with clean exit)*
 
 ## Installation
 
